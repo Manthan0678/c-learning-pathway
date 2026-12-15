@@ -41,5 +41,4 @@ int main(void){
     generateBill(300);
     generateBill(765.8908);
     return 0;
-
 }
