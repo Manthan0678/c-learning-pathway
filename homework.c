@@ -12,7 +12,7 @@ int main(){
 
     int min = arr[0];
     int max = arr[0];
-    int reversearr[n];
+    printf("the reverse elements: \n");
     for (int j = 0; j < n; j++){
         if (arr[j] < min){
             min = arr[j];
@@ -20,11 +20,11 @@ int main(){
         if (arr[j] > max){
             max = arr[j];
         }
+        printf("%d\n", arr[n-j-1]);
 
-        reversearr[j] = arr[n-j];
+
     }
-    printf("the maximum element is %d and the minimum element is %d.", max, min);
-    printf("%d", reversearr);
+    printf("the maximum element is %d and the minimum element is %d.\n", max, min);
 
     return 0;
 }
