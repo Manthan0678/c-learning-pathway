@@ -14,8 +14,15 @@ int main(){
     int max = arr[0];
     int odd = 0;
     int even = 0;
+    int search = 0;
+    printf("enter the element you want to search: ");
+    scanf("%d", &search);
     printf("the reverse elements: \n");
+    
     for (int j = 0; j < n; j++){
+        if (arr[j] == search){
+            search = j;
+        }
         if (arr[j] < min){
             min = arr[j];
         }
@@ -31,6 +38,7 @@ int main(){
 
 
     }
+    printf("the position of the required element in the array is %d. the first number is indexed as 0.\n", search);
     printf("the maximum element is %d and the minimum element is %d.\n", max, min);
     printf("the sum of odd numbers is %d and the sum of the even numbers is %d\n", odd, even);
 
